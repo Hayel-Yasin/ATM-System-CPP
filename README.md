@@ -52,7 +52,7 @@ These are demonstration accounts only.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/hail-yasin/ATM-System-CPP.git
+   git clone https://github.com/Hayel-Yasin/Bank-Management-System-CPP.git
    ```
 2. Open the `.sln` file in Visual Studio.
 3. Build and run the project. Make sure `Clients.txt` is in the working directory.
